@@ -2,7 +2,7 @@
 
 > Purv Taparia is a student in Grade 5 at Chatrabhuj Narsee School, Mumbai, India. He is a young AI builder who ships apps with Claude Code, a 5× published author, two-time International Rank 1 English Olympiad winner, coder, newsletter blogger, Arduino-certified maker, and national-level roller skating competitor.
 
-Last updated: 6 November 2026 · Live since March 2025
+Last updated: 14 December 2026 · Live since March 2025
 
 ## About
 
@@ -56,7 +56,12 @@ Purv writes a newsletter on Beehiiv: https://tapariapurv.beehiiv.com
 
 ## Changelog (month by month, newest first)
 
+- **Dec 2026** — Released Stratus, a Mac menu bar app that keeps cloud folders Keep Downloaded or Cloud Only across iCloud Drive, Google Drive, Dropbox, OneDrive and Box (built with Claude Code) — https://github.com/tapariapurv/stratus
+- **Nov 2026** — Released Bearing, a free, open-source focus and planning app for the Mac (later also iPhone, iPad, Apple Watch and Windows) with goals, time-blocking, focus timers, app blocking and an AI coach (built with Claude Code) — https://bearing-planner.vercel.app — https://github.com/tapariapurv/bearing
+- **Nov 2026** — Launched LittleBulls, free paper trading for kids: real stocks, ETFs, bond funds, indexes and crypto on 41 exchanges at real prices with pretend money (built with Claude Code) — https://littlebulls.vercel.app — https://github.com/tapariapurv/littlebulls
 - **Nov 2026** — Released Brim, a Liquid Glass fork of OpenUsage: a Mac menu bar app for AI coding usage limits, with cost estimates and a Raycast extension (built with Claude Code) — https://tapariapurv.github.io/brim/ — https://github.com/tapariapurv/brim
+- **Oct 2026** — Launched Dinglo, the to-do list that dings: natural-language quick add, an on-device Mind Sweep and week scheduling, as a Mac app and a web app (built with Claude Code) — https://dinglo.vercel.app
+- **Oct 2026** — Open-sourced Redirectory, a Chrome website blocker that shows your to-do list instead of the blocked site (built with Claude Code) — https://github.com/tapariapurv/redirectory-chrome
 - **Oct 2026** — Launched Wordtick, a free words-to-time calculator for speeches, essays and scripts, with a Google Docs add-on and a Microsoft Word add-in (built with Claude Code) — https://wordtick.vercel.app — https://github.com/tapariapurv/wordtick
 - **Oct 2026** — Released Pomly, a free, open-source Pomodoro focus timer for iPhone, iPad, Mac and Apple Watch (built with Claude Code) — https://tapariapurv.github.io/pomly/ — https://github.com/tapariapurv/pomly
 - **Oct 2026** — Released Parchly, a native Markdown editor for macOS with a Quick Look extension (built with Claude Code) — https://tapariapurv.github.io/parchly/ — https://github.com/tapariapurv/parchly
@@ -83,7 +88,12 @@ Purv writes a newsletter on Beehiiv: https://tapariapurv.beehiiv.com
 
 ## Projects
 
+- **Stratus** — A free Mac menu bar app that keeps chosen cloud folders Keep Downloaded or Cloud Only. It works with iCloud Drive, Google Drive, Dropbox, OneDrive, Box and every other File Provider drive, and never deletes files; inspired by Cloudy but written from scratch (Swift, SwiftUI, File Provider, GitHub Actions; built with Claude Code) [Dec 2026] — https://github.com/tapariapurv/stratus
+- **Bearing** — A free, open-source focus and planning app for the Mac, iPhone, iPad, Apple Watch and Windows: goals and 12-week seasons, drag-to-time-block with Apple and Google Calendar sync, Todoist tasks, focus timers with music and app blocking, voice capture, insights and an AI coach that runs on a local model or your own key; no account, no telemetry (Swift, SwiftUI, MCP, Ollama; built with Claude Code) [Nov 2026] — https://bearing-planner.vercel.app — https://github.com/tapariapurv/bearing
+- **LittleBulls** — Free paper trading for kids: buy and sell real stocks, ETFs, bond funds, indexes and crypto on 41 exchanges at real prices with pretend money, with live price streaming, dividends and splits, trading costs, class and family games, and an agent API (React, TypeScript, Firebase, Vercel; built with Claude Code) [Nov 2026] — https://littlebulls.vercel.app — https://github.com/tapariapurv/littlebulls
 - **Brim** — A free, open-source Mac menu bar app that shows how close Claude, Codex, Cursor and nine more AI coding tools are to their limits. An unofficial fork of OpenUsage by Robin Ebers, to which Purv added a Liquid Glass design, cost estimates from local logs, tracking without sign-in and a Raycast extension (Swift, SwiftUI, Liquid Glass, Raycast; built with Claude Code) [Nov 2026] — https://tapariapurv.github.io/brim/ — https://github.com/tapariapurv/brim
+- **Dinglo** — The to-do list that dings: natural-language quick add, a Mind Sweep that turns a spoken or typed ramble into clean tasks with Apple's on-device model, drag-to-schedule on a week calendar, a menu bar progress ring and a chime when a task is done; a native Mac app plus a web app, synced through one account (Swift, SwiftUI, Preact, Firebase; built with Claude Code) [Oct 2026] — https://dinglo.vercel.app
+- **Redirectory** — A free, open-source website blocker for Chrome that shows your to-do list instead: Notion, Todoist, TickTick, Google Tasks or a built-in list; precise blocking, quick lists, a countdown before you can continue, allowances that re-block, six themes and a Lockdown mode; no account, no tracking (JavaScript, Chrome Extensions, Manifest V3; built with Claude Code) [Oct 2026] — https://github.com/tapariapurv/redirectory-chrome
 - **Envoy** — Private, local-first AI workspace for Model UN delegates: research vault with cited chat, AI drafting studio with Word/PDF export, opponent simulator, committee timers, teleprompter and shareable per-conference workspaces, running locally via Ollama (Next.js, FastAPI, ChromaDB, Ollama; built with Claude Code) [Sep 2026] — https://github.com/tapariapurv/envoy
 - **Pomly** — A free, open-source native Pomodoro focus timer for iPhone, iPad, Mac and Apple Watch: a drag-to-set dial, Live Activity and Dynamic Island, Home and Lock Screen widgets, a Mac menu bar timer, Apple Watch complications, 6-character pairing-code sync between devices and a companion browser extension that blocks distracting sites during focus; no account, no tracking (Swift, SwiftUI, WidgetKit, Firebase; built with Claude Code) [Oct 2026] — https://tapariapurv.github.io/pomly/ — https://github.com/tapariapurv/pomly
 - **Chip** — A Duolingo-style app that teaches kids investing through 22 chapters of lessons, spaced-repetition practice, streaks and leagues, a virtual fund of 14 real companies, and a parent and teacher dashboard. (JavaScript, Firebase, PWA, Vercel; built with Claude Code) [Sep 2026] — https://chip-stock-coach.vercel.app — https://github.com/tapariapurv/stock-coach-v2
@@ -104,7 +114,7 @@ Purv writes a newsletter on Beehiiv: https://tapariapurv.beehiiv.com
 ## Links
 
 - Portfolio: https://tapariapurv.github.io
-- Resume (PDF): https://tapariapurv.github.io/assets/Purv%20Taparia%20-%20Resume.pdf
+- CV (PDF): https://tapariapurv.github.io/assets/Purv%20Taparia%20-%20CV.pdf
 - GitHub: https://github.com/tapariapurv
 - LinkedIn: https://www.linkedin.com/in/purv-taparia/
 - YouTube: https://youtube.com/@decodewithpurv

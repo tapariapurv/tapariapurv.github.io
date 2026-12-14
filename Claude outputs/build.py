@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Purv Taparia - Resume builder.
+"""Purv Taparia - CV builder.
 
 Source of truth. Edit the content lists below, then run:
-    python3 build.py            -> writes resume.html
-    (WeasyPrint renders resume.html -> "Purv Taparia - Resume.pdf")
+    python3 build.py            -> writes cv.html
+    (WeasyPrint renders cv.html -> "Purv Taparia - CV.pdf")
 
 Rules (learned the hard way):
   * NO emoji anywhere - they render as boxes in WeasyPrint. Icons are inline SVG (Bootstrap Icons) via ic().
@@ -73,12 +73,15 @@ PROFILE = {
     "tags": [("mortarboard-fill", "Student"), ("code-slash", "Coder"),
              ("pencil-fill", "Author &amp; Blogger"), ("geo-alt", "Mumbai, India")],
     "summary": (
-        "Grade 5 student at Chatrabhuj Narsee School, Mumbai. Programs in HTML, CSS, JavaScript, Python "
-        "and C++, and builds web apps with React, TypeScript, Next.js and Firebase. Designs and solders "
-        "Arduino and ESP8266 hardware &mdash; a playable NeoPixel game, an air quality monitor, a radar "
-        "system and a live stock-market alert device. Holds five certifications: Arduino Junior (96%), Arduino Senior (91%), "
-        "Claude 101, Claude Code 101 and Claude Code in Action (perfect 8/8). Published 5 books on Amazon and Bribooks, won "
-        "International Rank 1 in the English Olympiad twice, and competes at national level in roller skating."
+        "Grade 5 student at Chatrabhuj Narsee School, Mumbai, and an AI builder who ships real software with "
+        "Claude Code. Has built 24 projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
+        "(Bearing, Pomly, Parchly, Stratus, Brim, Dinglo), web apps in React, TypeScript, Next.js and Firebase "
+        "(LittleBulls, Chip, Logek, Academix), Chrome extensions, Python data tools, and Arduino and ESP8266 hardware. "
+        "Primary researcher in the DRIPBL research program, where he built GuardianX, a quantum machine-learning "
+        "theft-detection system. Holds five certifications: Arduino Junior (96%), Arduino Senior (91%), Claude 101, "
+        "Claude Code 101 and Claude Code in Action (perfect 8/8). Published 5 books on Amazon and Bribooks, won "
+        "International Rank 1 in the English Olympiad three times, debates and does Model UN, and competes at national "
+        "level in roller skating."
     ),
 }
 
@@ -96,6 +99,7 @@ STATS = [
     ("book-fill", "5", "Books Published"),
     ("lightning-fill", "96%", "Arduino Score"),
     ("trophy-fill", "&#8377;50K", "IEO Prize Won"),
+    ("code-slash", "24", "Projects Built"),
 ]
 
 ACH = [
@@ -110,13 +114,16 @@ ACH = [
 ]
 
 SKILLS = [
-    ("code-slash", "Code", "HTML &amp; CSS &middot; JavaScript &middot; Python &middot; C++ &middot; Swift &amp; SwiftUI &middot; Block Coding"),
-    ("globe", "Web", "React &middot; TypeScript &middot; Next.js &middot; Tailwind CSS &middot; GSAP &middot; Vite"),
-    ("cpu", "Hardware", "Arduino &middot; ESP8266 &middot; NeoPixels &middot; Sensors &middot; Breadboards &amp; LEDs"),
-    ("robot", "AI", "Claude / Anthropic &middot; Veo 3.1 &middot; Nano Banana Pro &middot; Prompt Engineering"),
-    ("database", "Backend", "Firebase &middot; SQLite &middot; REST APIs &middot; GitHub Pages &middot; Vercel"),
-    ("bar-chart-fill", "Productivity", "Excel (formulas, macros) &middot; PowerPoint"),
-    ("pencil-fill", "Writing", "Descriptive stories &middot; Essays &middot; Newsletter (Beehiiv) &middot; 5 published books"),
+    ("code-slash", "Code", "HTML &amp; CSS &middot; JavaScript &middot; TypeScript &middot; Python &middot; C++ &middot; Swift &middot; Block Coding"),
+    ("globe", "Web", "React &middot; Next.js &middot; Preact &middot; Tailwind CSS &middot; GSAP &middot; Vite &middot; PWAs &middot; Chrome Extensions (MV3)"),
+    ("laptop", "Apple", "SwiftUI &middot; AppKit &middot; WidgetKit &middot; Live Activities &middot; watchOS &middot; File Provider &middot; Menu bar apps"),
+    ("database", "Backend", "Firebase &middot; SQLite &middot; FastAPI &middot; Express &middot; Streamlit &middot; REST APIs &middot; Vercel &middot; GitHub Pages"),
+    ("robot", "AI", "Claude Code (hooks, skills, MCP, subagents) &middot; Ollama &amp; local LLMs &middot; Qiskit quantum ML &middot; Computer vision &middot; Prompt engineering &middot; Veo 3.1 &middot; Nano Banana Pro"),
+    ("cpu", "Hardware", "Arduino &middot; ESP8266 / ESP32 &middot; Raspberry Pi &middot; NeoPixels &middot; Sensors &amp; servos &middot; PID control &middot; 3D-printed enclosures"),
+    ("bar-chart-fill", "Data", "Web scraping &middot; PDF data extraction &middot; Stock market analysis &middot; Excel (formulas, macros) &middot; PowerPoint"),
+    ("terminal-fill", "Tools", "Git &amp; GitHub &middot; GitHub Actions &middot; Xcode &middot; Obsidian &middot; Affinity"),
+    ("pencil-fill", "Writing", "Stories &middot; Essays &middot; Speeches &middot; Newsletter (Beehiiv) &middot; 5 published books"),
+    ("send-fill", "Speaking", "Debate &middot; Model UN &middot; Public speaking &middot; Presentations"),
 ]
 
 BOOKS = [
@@ -147,13 +154,22 @@ CERTS = [
 ]
 
 EXP = [
+    ("cpu", "Primary Researcher &middot; GuardianX", "DRIPBL STEAM Analytics research program", "Jun &ndash; Nov 2026",
+     "Built a cloud-edge-fog quantum machine-learning pipeline that spots cash-register theft: a Raspberry Pi fog node, "
+     "ResNet-18 features with a quantum-kernel SVM ensemble (Qiskit), a YOLOv8 cash detector, an AI judge and a live "
+     "dashboard where a human makes the final call. Presented as GuardianX in December 2026."),
+    ("terminal-fill", "Independent App Developer", "Built with Claude Code", "2025 &ndash; Present",
+     "Designs, builds and ships free apps end to end: Mac, iPhone, iPad and Apple Watch apps, web apps, Chrome "
+     "extensions and data tools, each with its own website, docs and releases."),
+    ("github", "Open-Source Maintainer", "GitHub", "2026 &ndash; Present",
+     "Maintains Bearing, LittleBulls, Stratus, Brim, Redirectory, Envoy, Indian Stock Data Hub, MarkItDown GUI and "
+     "LiteWarden as public repositories."),
     ("pencil-fill", "Author &amp; Self-Publisher", "Independent", "Mar 2025 &ndash; May 2026",
      "Researched, wrote and published <i>10-Year-Olds Decode the Stock Market</i> for young readers, "
      "then produced YouTube Shorts to market it."),
-    ("send-fill", "Newsletter Writer", "Beehiiv", "2025 &ndash; Present",
-     "Publishes essays on projects, writing and learning."),
-    ("github", "Open-Source Maintainer", "GitHub", "2026 &ndash; Present",
-     "Maintains Envoy, Indian Stock Data Hub, MarkItDown GUI and LiteWarden as public repositories."),
+    ("youtube", "Creator", "YouTube &middot; LinkedIn &middot; Beehiiv", "2025 &ndash; Present",
+     "Runs the Decode With Purv YouTube channel (book, finance and build videos), posts project write-ups on LinkedIn "
+     "and writes a newsletter on projects, writing and learning."),
 ]
 
 EDU = [
@@ -165,13 +181,55 @@ EDU = [
      "Variables, conditionals, loops, functions and data structures."),
 ]
 
+ACT = [
+    ("flag-fill", "Leadership", "Candidate for Head Boy and Phoenix House Captain, Fawn Council 2026, on a "
+     "&ldquo;plans, not wishes&rdquo; platform of public-speaking workshops and productivity systems for students"),
+    ("send-fill", "Debate, MUN &amp; Speaking", "Debate, Model UN and speech classes at Luna; public speaking at "
+     "Confidence Bay. Built Envoy, an AI workspace for Model UN delegates"),
+    ("gear-wide-connected", "Robotics &amp; Coding", "MakerWorks Lab robotics (Micro:Bit to Arduino) and Mumbai Coding "
+     "Lab (ESP32 and ESP8266 builds); building Purv Bot, a PID line-following robot"),
+    ("calculator-fill", "Academics", "Olympiad preparation (SOF, IPM, NMTC), Cambridge Global Perspectives, Spanish "
+     "and French at school, and Bhagavad Gita classes"),
+    ("speedometer2", "Sports &amp; Games", "Competitive roller skating (national 5th), table tennis and chess classes"),
+]
+
 # badges: "live", "hw", "prog", "cc"
 PROJ = [
+    ("database", "Stratus", ["live", "cc"], "December 2026",
+     "Free Mac menu bar app that keeps chosen cloud folders downloaded or cloud-only across iCloud Drive, Google "
+     "Drive, Dropbox, OneDrive, Box and every File Provider drive. Never deletes files.",
+     ["Swift", "SwiftUI", "File Provider"],
+     ("github", "github.com/tapariapurv/stratus", "https://github.com/tapariapurv/stratus")),
+    ("geo-alt", "Bearing", ["live", "cc"], "November 2026",
+     "Open-source focus and planning app for Mac, iPhone, iPad, Apple Watch and Windows: 12-week seasons, "
+     "time-blocking with calendar sync, focus timers with app blocking and a local AI coach.",
+     ["Swift", "SwiftUI", "MCP", "Ollama"],
+     ("globe", "bearing-planner.vercel.app", "https://bearing-planner.vercel.app")),
+    ("bar-chart-fill", "LittleBulls", ["live", "cc"], "November 2026",
+     "Free paper trading for kids: real stocks, ETFs, bonds and crypto on 41 exchanges at live prices with pretend "
+     "money, dividends and splits, class and family games, and an agent API.",
+     ["React", "TypeScript", "Firebase"],
+     ("globe", "littlebulls.vercel.app", "https://littlebulls.vercel.app")),
     ("laptop", "Brim", ["live", "cc"], "November 2026",
      "Free Mac menu bar app showing how close Claude, Codex, Cursor and nine more AI coding tools are "
      "to their limits. Fork of OpenUsage with a Liquid Glass design, cost estimates and a Raycast extension.",
      ["Swift", "SwiftUI", "Liquid Glass", "Raycast"],
      ("globe", "tapariapurv.github.io/brim", "https://tapariapurv.github.io/brim/")),
+    ("shield-fill-check", "GuardianX", ["hw", "cc"], "November 2026",
+     "Quantum machine-learning theft detector for cash counters, built in the DRIPBL research program: Raspberry Pi "
+     "fog node, quantum-kernel SVM ensemble, YOLOv8 cash detector and a live command-center dashboard.",
+     ["Python", "Qiskit", "PyTorch", "Raspberry Pi"],
+     ("github", "github.com/tapariapurv/dribpl_qml_pipeline_v2", "https://github.com/tapariapurv/dribpl_qml_pipeline_v2")),
+    ("envelope-fill", "Dinglo", ["live", "cc"], "October 2026",
+     "The to-do list that dings: natural-language quick add, a Mind Sweep that turns a ramble into tasks with Apple's "
+     "on-device model, drag-to-schedule and a menu bar progress ring. Mac and web, synced.",
+     ["Swift", "SwiftUI", "Preact", "Firebase"],
+     ("globe", "dinglo.vercel.app", "https://dinglo.vercel.app")),
+    ("send-fill", "Redirectory", ["live", "cc"], "October 2026",
+     "Open-source Chrome website blocker that shows your to-do list instead (Notion, Todoist, TickTick, Google Tasks): "
+     "countdowns, allowances that re-block, six themes and a Lockdown mode.",
+     ["JavaScript", "Chrome Extensions", "Manifest V3"],
+     ("github", "github.com/tapariapurv/redirectory-chrome", "https://github.com/tapariapurv/redirectory-chrome")),
     ("flag-fill", "Envoy", ["live", "cc"], "September 2026",
      "Private, local-first AI workspace for Model UN delegates: chats with research documents with "
      "citations, drafts position papers for Word or PDF, simulates an opposing delegation, and runs "
@@ -214,6 +272,10 @@ PROJ = [
      "KPI cards, performance charts, a points system and a study planner on its own API.",
      ["React", "Express", "SQLite", "Tailwind"],
      ("globe", "lumino-s.vercel.app", "https://lumino-s.vercel.app")),
+    ("robot", "Purv Bot", ["hw", "prog"], "September 2026",
+     "PID line-following robot tuned for stability over speed: Arduino Nano, 8-channel reflectance array and TB6612FNG "
+     "motor driver, with an auto-calibration spin at start.",
+     ["Arduino", "C++", "PID Control"], None),
     ("bar-chart-fill", "Market Alert Matrix", ["hw"], "August 2026",
      "ESP8266 device with a 16-LED NeoPixel ring showing live market movement &mdash; one LED per 0.2% "
      "move, piezo alarm past 1%.",
@@ -304,7 +366,7 @@ p.sum {{ text-align: justify; line-height: 1.62; }}
 table.skills {{ width: 100%; border-collapse: collapse; }}
 table.skills td {{ border-bottom: 0.5pt solid #e6ebf2; padding: 2.3pt 0; font-size: 7.7pt; vertical-align: middle; }}
 table.skills tr:last-child td {{ border-bottom: none; }}
-table.skills td.k {{ width: 24%; font-size: 6.6pt; font-weight: 700; color: {DIM}; letter-spacing: 0.8pt;
+table.skills td.k {{ width: 14%; font-size: 6.6pt; font-weight: 700; color: {DIM}; letter-spacing: 0.8pt;
                      text-transform: uppercase; }}
 table.skills td.k svg.ic {{ margin-right: 3pt; }}
 
@@ -313,7 +375,7 @@ table.skills td.k svg.ic {{ margin-right: 3pt; }}
 .ach .row .i {{ width: 15pt; flex: none; }}
 .ach .row b {{ font-size: 8.2pt; color: {INK}; }}
 
-.p2 {{ page-break-before: always; }}
+.p2 {{ margin-top: 4pt; }}
 .proj-grid {{ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4pt; }}
 .card {{ border: 0.8pt solid {LINE}; border-radius: 7pt; padding: 5pt 8pt 3pt 8pt; break-inside: avoid; }}
 .card .t {{ font-size: 9.1pt; font-weight: 700; color: {INK}; }}
@@ -394,17 +456,21 @@ def body():
     rows = [
         (h2("person-fill", "Profile") + f'<p class="sum">{PROFILE["summary"]}</p>',
          h2("book-fill", "Published Books") + books()),
-        (h2("briefcase-fill", "Experience") + exp, h2("patch-check-fill", "Certifications") + certs()),
-        (h2("gear-fill", "Skills") + skills(), h2("bank2", "Education") + edu()),
+        (h2("briefcase-fill", "Experience") + exp,
+         h2("patch-check-fill", "Certifications") + certs() + h2("bank2", "Education") + edu()),
     ]
-    return '<table class="body-tbl">' + "".join(
+    return ('<table class="body-tbl">' + "".join(
         f'<tr><td class="l">{l}</td><td class="r">{r}</td></tr>' for l, r in rows) + "</table>"
+        + f'<div style="break-inside: avoid">{h2("gear-fill", "Skills")}{skills()}</div>')
 
 
 def achievements():
     rows = "".join(f'<div class="row"><div class="i">{ic(i, AC, 9.5)}</div><div><b>{t}</b> '
                    f'<span style="color:{DIM}">&mdash;</span> {d}</div></div>' for i, t, d in ACH)
-    return h2("trophy-fill", "Achievements") + f'<div class="ach">{rows}</div>'
+    act = "".join(f'<div class="row"><div class="i">{ic(i, AC, 9.5)}</div><div><b>{t}</b> '
+                  f'<span style="color:{DIM}">&mdash;</span> {d}</div></div>' for i, t, d in ACT)
+    return (h2("trophy-fill", "Achievements") + f'<div class="ach">{rows}</div>'
+            + '<div style="break-inside: avoid">' + h2("flag-fill", "Leadership &amp; Activities") + f'<div class="ach">{act}</div></div>')
 
 
 BADGE = {
@@ -431,7 +497,7 @@ def projects():
 def build():
     doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Purv Taparia &mdash; Resume</title>
+<title>Purv Taparia &mdash; CV</title>
 <meta name="description" content="Purv Taparia - student, coder and 5x published author from Mumbai, India.">
 <meta name="author" content="Purv Taparia">
 <style>{CSS}</style></head><body>
@@ -441,9 +507,9 @@ def build():
 {achievements()}
 {projects()}
 </body></html>"""
-    with open("resume.html", "w", encoding="utf-8") as f:
+    with open("cv.html", "w", encoding="utf-8") as f:
         f.write(doc)
-    print("wrote resume.html", len(doc), "bytes")
+    print("wrote cv.html", len(doc), "bytes")
 
 
 if __name__ == "__main__":

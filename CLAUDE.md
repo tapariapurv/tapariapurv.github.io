@@ -11,7 +11,7 @@ This is Purv Taparia's personal portfolio: a static site with no build system, p
 - `assets/fonts/` — self-hosted WOFF2 fonts (Inter Tight + JetBrains Mono). Don't re-add Google Fonts links.
 - `404.html` — custom not-found page (noindex, not in the sitemap).
 - `privacy.html`, `terms.html` — standalone legal pages, same visual system as the main site.
-- `assets/Purv Taparia - Resume.pdf` — the resume, linked from the hero "Download Resume" button. It's a PDF edited outside this repo; flag bio changes to Purv rather than trying to edit it. (`Resume Old.pdf` is the previous version.)
+- `assets/Purv Taparia - CV.pdf` — the CV, linked from the hero "Download CV" button. It's a PDF edited outside this repo; flag bio changes to Purv rather than trying to edit it. (`CV Old.pdf` is the previous version.)
 - `assets/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` — the trace-P logo mark (spec in `.design-sync/design-principles.md` §11a). The nav logo is the same mark inlined as SVG in `index.html`; keep them identical.
 - `assets/og-image.png` — social preview image referenced by `og:image`, `twitter:image`, and the Person JSON-LD. Don't delete it.
 - `sitemap.xml` — referenced from `robots.txt`; add any new top-level page to it.
@@ -31,7 +31,7 @@ No install/build step. Open `index.html` directly in a browser, or serve the dir
 
 Purv's grade, school, and other biographical facts are duplicated in multiple places and must be updated together whenever they change:
 - `index.html`: `#about` intro paragraph (the hero `.hero-desc` deliberately stays a short headline — "a student from Mumbai" — with no grade or school), the hero cards and marquee, the "Who is Purv Taparia?" FAQ answer (JSON-LD `text` + visible `<p>`), and the Person JSON-LD (`alumniOf`, `award` grade references).
-- `assets/Purv Taparia - Resume.pdf`: Education section (PDF, edited outside the repo — remind Purv to regenerate it).
+- `assets/Purv Taparia - CV.pdf`: Education section (PDF, edited outside the repo — remind Purv to regenerate it).
 - `llms.txt`: intro line and About section.
 - `privacy.html`: the "Children's privacy" section currently says the school name *is* published — keep this wording consistent with whatever is actually shown elsewhere on the site.
 
@@ -43,7 +43,7 @@ Purv's grade, school, and other biographical facts are duplicated in multiple pl
 - **Published Books** ↔ `#books`
 - **Technical Skills** ↔ the skill groups in `#about`
 - **Changelog** ↔ `#latest` (month-by-month history, newest first — projects, certifications and milestones; only the newest month shows, older ones sit behind "View Full History" as `.log-extra` rows. When a new month starts, add it as the first `<li>` (no `.log-extra`), add `.log-extra` to the previous month, and keep the whole history)
-- **AI emphasis is deliberate.** Purv's positioning leads with AI building: the hero line, typewriter words (`AI Builder`), title/meta, Person `jobTitle`. Any project built with Claude Code gets a `<span class="proj-tag t-ai">✳ Claude Code</span>` badge on both its project card and its changelog row, and "built with Claude Code" in `llms.txt` (source of truth: the resume's project badges).
+- **AI emphasis is deliberate.** Purv's positioning leads with AI building: the hero line, typewriter words (`AI Builder`), title/meta, Person `jobTitle`. Any project built with Claude Code gets a `<span class="proj-tag t-ai">✳ Claude Code</span>` badge on both its project card and its changelog row, and "built with Claude Code" in `llms.txt` (source of truth: the CV's project badges).
 - Changelog rows without an exact month (Olympiads, which are only known by grade) use `<span class="log-date">2024–25<small>Grade 3</small></span>` instead of `<time>`. Grade 5 = school year 2026–27, and the school year runs June to March. Don't invent months.
 - **Projects** ↔ `#projects` (every card, same order, with `[Mon YYYY]` date, tech, and the card's link if it has one). Software projects also get an entry in the "Software Projects" ItemList JSON-LD in `index.html`. The FAQ "What projects…" answer just links to `#projects`, so it doesn't need updating.
 - **Links** ↔ hero/contact links
