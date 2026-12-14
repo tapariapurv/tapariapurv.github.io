@@ -74,9 +74,9 @@ PROFILE = {
              ("pencil-fill", "Author &amp; Blogger"), ("geo-alt", "Mumbai, India")],
     "summary": (
         "Grade 5 student at Chatrabhuj Narsee School, Mumbai, and an AI builder who ships real software with "
-        "Claude Code. Has built 24 projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
-        "(Bearing, Pomly, Parchly, Stratus, Brim, Dinglo), web apps in React, TypeScript, Next.js and Firebase "
-        "(LittleBulls, Chip, Logek, Academix), Chrome extensions, Python data tools, and Arduino and ESP8266 hardware. "
+        "Claude Code. Has built 15 featured projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
+        "(Bearing, Pomly, Brim), web apps in React, TypeScript, Next.js and Firebase "
+        "(LittleBulls, Logek, Envoy), Chrome extensions, Python data tools, and Arduino and ESP8266 hardware. "
         "Primary researcher in the DRIPBL research program, where he built GuardianX, a quantum machine-learning "
         "theft-detection system. Holds five certifications: Arduino Junior (96%), Arduino Senior (91%), Claude 101, "
         "Claude Code 101 and Claude Code in Action (perfect 8/8). Published 5 books on Amazon and Bribooks, won "
@@ -99,7 +99,7 @@ STATS = [
     ("book-fill", "5", "Books Published"),
     ("lightning-fill", "96%", "Arduino Score"),
     ("trophy-fill", "&#8377;50K", "IEO Prize Won"),
-    ("code-slash", "24", "Projects Built"),
+    ("code-slash", "15", "Featured Projects"),
 ]
 
 ACH = [
@@ -162,8 +162,8 @@ EXP = [
      "Designs, builds and ships free apps end to end: Mac, iPhone, iPad and Apple Watch apps, web apps, Chrome "
      "extensions and data tools, each with its own website, docs and releases."),
     ("github", "Open-Source Maintainer", "GitHub", "2026 &ndash; Present",
-     "Maintains Bearing, LittleBulls, Stratus, Brim, Redirectory, Envoy, Indian Stock Data Hub, MarkItDown GUI and "
-     "LiteWarden as public repositories."),
+     "Maintains Bearing, LittleBulls, GuardianX, Indian Stock Data Hub, Pomly, Envoy, Redirectory, Hueframe, "
+     "Wordtick and Brim as public repositories."),
     ("pencil-fill", "Author &amp; Self-Publisher", "Independent", "Mar 2025 &ndash; May 2026",
      "Researched, wrote and published <i>10-Year-Olds Decode the Stock Market</i> for young readers, "
      "then produced YouTube Shorts to market it."),
@@ -187,7 +187,7 @@ ACT = [
     ("send-fill", "Debate, MUN &amp; Speaking", "Debate, Model UN and speech classes at Luna; public speaking at "
      "Confidence Bay. Built Envoy, an AI workspace for Model UN delegates"),
     ("gear-wide-connected", "Robotics &amp; Coding", "MakerWorks Lab robotics (Micro:Bit to Arduino) and Mumbai Coding "
-     "Lab (ESP32 and ESP8266 builds); building Purv Bot, a PID line-following robot"),
+     "Lab (ESP32 and ESP8266 builds)"),
     ("calculator-fill", "Academics", "Olympiad preparation (SOF, IPM, NMTC), Cambridge Global Perspectives, Spanish "
      "and French at school, and Bhagavad Gita classes"),
     ("speedometer2", "Sports &amp; Games", "Competitive roller skating (national 5th), table tennis and chess classes"),
@@ -195,11 +195,6 @@ ACT = [
 
 # badges: "live", "hw", "prog", "cc"
 PROJ = [
-    ("database", "Stratus", ["live", "cc"], "December 2026",
-     "Free Mac menu bar app that keeps chosen cloud folders downloaded or cloud-only across iCloud Drive, Google "
-     "Drive, Dropbox, OneDrive, Box and every File Provider drive. Never deletes files.",
-     ["Swift", "SwiftUI", "File Provider"],
-     ("github", "github.com/tapariapurv/stratus", "https://github.com/tapariapurv/stratus")),
     ("geo-alt", "Bearing", ["live", "cc"], "November 2026",
      "Open-source focus and planning app for Mac, iPhone, iPad, Apple Watch and Windows: 12-week seasons, "
      "time-blocking with calendar sync, focus timers with app blocking and a local AI coach.",
@@ -210,109 +205,70 @@ PROJ = [
      "money, dividends and splits, class and family games, and an agent API.",
      ["React", "TypeScript", "Firebase"],
      ("globe", "littlebulls.vercel.app", "https://littlebulls.vercel.app")),
-    ("laptop", "Brim", ["live", "cc"], "November 2026",
-     "Free Mac menu bar app showing how close Claude, Codex, Cursor and nine more AI coding tools are "
-     "to their limits. Fork of OpenUsage with a Liquid Glass design, cost estimates and a Raycast extension.",
-     ["Swift", "SwiftUI", "Liquid Glass", "Raycast"],
-     ("globe", "tapariapurv.github.io/brim", "https://tapariapurv.github.io/brim/")),
     ("shield-fill-check", "GuardianX", ["hw", "cc"], "November 2026",
      "Quantum machine-learning theft detector for cash counters, built in the DRIPBL research program: Raspberry Pi "
      "fog node, quantum-kernel SVM ensemble, YOLOv8 cash detector and a live command-center dashboard.",
      ["Python", "Qiskit", "PyTorch", "Raspberry Pi"],
      ("github", "github.com/tapariapurv/dribpl_qml_pipeline_v2", "https://github.com/tapariapurv/dribpl_qml_pipeline_v2")),
-    ("envelope-fill", "Dinglo", ["live", "cc"], "October 2026",
-     "The to-do list that dings: natural-language quick add, a Mind Sweep that turns a ramble into tasks with Apple's "
-     "on-device model, drag-to-schedule and a menu bar progress ring. Mac and web, synced.",
-     ["Swift", "SwiftUI", "Preact", "Firebase"],
-     ("globe", "dinglo.vercel.app", "https://dinglo.vercel.app")),
-    ("send-fill", "Redirectory", ["live", "cc"], "October 2026",
-     "Open-source Chrome website blocker that shows your to-do list instead (Notion, Todoist, TickTick, Google Tasks): "
-     "countdowns, allowances that re-block, six themes and a Lockdown mode.",
-     ["JavaScript", "Chrome Extensions", "Manifest V3"],
-     ("github", "github.com/tapariapurv/redirectory-chrome", "https://github.com/tapariapurv/redirectory-chrome")),
-    ("flag-fill", "Envoy", ["live", "cc"], "September 2026",
-     "Private, local-first AI workspace for Model UN delegates: chats with research documents with "
-     "citations, drafts position papers for Word or PDF, simulates an opposing delegation, and runs "
-     "committee timers. Fully offline via Ollama.",
-     ["Next.js", "FastAPI", "ChromaDB", "Ollama"],
-     ("github", "github.com/tapariapurv/envoy", "https://github.com/tapariapurv/envoy")),
+    ("calculator-fill", "Indian Stock Data Hub", ["live", "cc"], "September 2026",
+     "Streamlit research desk for Indian listed companies: scrapes ratios and filings, extracts every "
+     "figure from the PDFs, and exports Excel and Word reports. Optional AI runs fully offline via Ollama.",
+     ["Python", "Streamlit", "Ollama"],
+     ("github", "github.com/tapariapurv/indian-stock-data-hub", "https://github.com/tapariapurv/indian-stock-data-hub")),
     ("speedometer2", "Pomly", ["live", "cc"], "October 2026",
      "Free, open-source native Pomodoro timer for iPhone, iPad, Mac and Apple Watch: Live Activities, "
      "widgets, a Mac menu bar timer, Watch complications, pairing-code sync and a site-blocking "
      "browser extension.",
      ["Swift", "SwiftUI", "WidgetKit", "Firebase"],
      ("globe", "tapariapurv.github.io/pomly", "https://tapariapurv.github.io/pomly/")),
-    ("bar-chart-fill", "Chip", ["live", "cc"], "September 2026",
-     "Duolingo-style app that teaches kids investing: 22 chapters of lessons, spaced-repetition practice, "
-     "streaks and leagues, a virtual fund of 14 real stocks, and a parent and teacher dashboard.",
-     ["JavaScript", "Firebase", "PWA"],
-     ("globe", "chip-stock-coach.vercel.app", "https://chip-stock-coach.vercel.app")),
-    ("pencil-fill", "Wordtick", ["live", "cc"], "October 2026",
-     "Words-to-time calculator for speeches, essays and scripts: reading-aloud and silent times "
-     "at three speeds. Also a Google Docs and Word add-in.",
-     ["JavaScript", "Apps Script", "Office Add-ins"],
-     ("globe", "wordtick.vercel.app", "https://wordtick.vercel.app")),
-    ("book-fill", "Logek", ["live", "cc"], "August 2026",
-     "Adaptive vocabulary app using Bayesian skill estimation and SM-2 spaced repetition, with MCQ "
-     "challenges, XP, streaks and unlockable themes.",
-     ["React", "TypeScript", "Firebase", "Tailwind"],
-     ("globe", "tapariapurv.github.io/Logek", "https://tapariapurv.github.io/Logek")),
-    ("pencil-fill", "Parchly", ["live", "cc"], "October 2026",
-     "Native Markdown editor for macOS: a Document mode that hides syntax as you read, a floating "
-     "formatting bar, side-by-side preview with math and Mermaid, 10 themes and a Finder Quick Look extension.",
-     ["Swift", "AppKit", "SwiftUI"],
-     ("globe", "tapariapurv.github.io/parchly", "https://tapariapurv.github.io/parchly/")),
-    ("calculator-fill", "Indian Stock Data Hub", ["live", "cc"], "September 2026",
-     "Streamlit research desk for Indian listed companies: scrapes ratios and filings, extracts every "
-     "figure from the PDFs, and exports Excel and Word reports. Optional AI runs fully offline via Ollama.",
-     ["Python", "Streamlit", "Ollama"],
-     ("github", "github.com/tapariapurv/indian-stock-data-hub", "https://github.com/tapariapurv/indian-stock-data-hub")),
-    ("mortarboard-fill", "Academix", ["live", "cc"], "September 2026",
-     "School performance dashboard with student, teacher, parent and admin portals: grades, assignments, "
-     "KPI cards, performance charts, a points system and a study planner on its own API.",
-     ["React", "Express", "SQLite", "Tailwind"],
-     ("globe", "lumino-s.vercel.app", "https://lumino-s.vercel.app")),
-    ("robot", "Purv Bot", ["hw", "prog"], "September 2026",
-     "PID line-following robot tuned for stability over speed: Arduino Nano, 8-channel reflectance array and TB6612FNG "
-     "motor driver, with an auto-calibration spin at start.",
-     ["Arduino", "C++", "PID Control"], None),
-    ("bar-chart-fill", "Market Alert Matrix", ["hw"], "August 2026",
-     "ESP8266 device with a 16-LED NeoPixel ring showing live market movement &mdash; one LED per 0.2% "
-     "move, piezo alarm past 1%.",
-     ["ESP8266", "C++", "NeoPixels", "APIs"], None),
-    ("laptop", "Hueframe", ["live", "cc"], "October 2026",
-     "Generates 4K&ndash;8K wallpapers for desktop, iPad and iPhone in any colour: 30 generative styles "
-     "with infinite variations, live device previews, colour matching and lossless PNG export up to 8K.",
-     ["JavaScript", "Canvas API", "HTML", "CSS"],
-     ("globe", "hueframe.vercel.app", "https://hueframe.vercel.app")),
-    ("code-slash", "MarkItDown GUI", ["live", "cc"], "September 2026",
-     "Always-on local wrapper for Microsoft's MarkItDown: drag-and-drop web GUI and a REST API that turn "
-     "PDFs, Office files, images, audio, web pages and YouTube links into clean Markdown. Localhost only.",
-     ["Python", "MarkItDown", "REST API"],
-     ("github", "github.com/tapariapurv/markitdown-gui", "https://github.com/tapariapurv/markitdown-gui")),
-    ("shield-fill-check", "LiteWarden", ["prog", "cc"], "January 2026",
-     "Local-first Chrome extension for on-device password management and autofill. Nothing leaves the "
-     "browser. Free and open source.",
-     ["JavaScript", "Chrome APIs", "HTML/CSS"],
-     ("github", "github.com/tapariapurv/chrome-extension", "https://github.com/tapariapurv/chrome-extension")),
+    ("flag-fill", "Envoy", ["live", "cc"], "September 2026",
+     "Private, local-first AI workspace for Model UN delegates: chats with research documents with "
+     "citations, drafts position papers for Word or PDF, simulates an opposing delegation, and runs "
+     "committee timers. Fully offline via Ollama.",
+     ["Next.js", "FastAPI", "ChromaDB", "Ollama"],
+     ("github", "github.com/tapariapurv/envoy", "https://github.com/tapariapurv/envoy")),
+    ("send-fill", "Radar System", ["hw"], "May 2026",
+     "Arduino UNO radar using an ultrasonic sensor for signal processing and real-time object detection.",
+     ["Arduino", "C++", "Ultrasonic"],
+     ("youtube", "Watch on YouTube", "https://youtube.com/shorts/xNrgtW_awv8")),
     ("gear-fill", "Air Quality Monitor", ["hw"], "November 2025",
      "Portable AQI monitor built during Delhi's air crisis: MQ135 gas sensor, 128&times;64 OLED and "
      "Arduino Nano in a custom enclosure.",
      ["Arduino", "C++", "Sensors"],
      ("youtube", "Watch on YouTube", "https://youtube.com/shorts/qGbcmELwwhQ")),
-    ("send-fill", "Radar System", ["hw"], "May 2026",
-     "Arduino UNO radar using an ultrasonic sensor for signal processing and real-time object detection.",
-     ["Arduino", "C++", "Ultrasonic"],
-     ("youtube", "Watch on YouTube", "https://youtube.com/shorts/xNrgtW_awv8")),
-    ("globe", "Velvet Pour", ["live"], "August 2026",
-     "GSAP-animated cocktail brand landing page with scroll-triggered timelines and SplitText reveals, "
-     "built in React and deployed on Vercel.",
-     ["React", "GSAP", "Tailwind", "Vite"],
-     ("globe", "cocktail-site-lac.vercel.app", "https://cocktail-site-lac.vercel.app/")),
+    ("bar-chart-fill", "Market Alert Matrix", ["hw"], "August 2026",
+     "ESP8266 device with a 16-LED NeoPixel ring showing live market movement &mdash; one LED per 0.2% "
+     "move, piezo alarm past 1%.",
+     ["ESP8266", "C++", "NeoPixels", "APIs"], None),
     ("cpu", "Neo-Pixel Game", ["hw"], "January 2026",
      "Playable 8&times;8 NeoPixel grid game with piezo buzzer, rechargeable battery and 3D-printed enclosure.",
      ["Arduino", "C++", "NeoPixels"],
      ("github", "github.com/tapariapurv/neopixel-game", "https://github.com/tapariapurv/neopixel-game")),
+    ("send-fill", "Redirectory", ["live", "cc"], "October 2026",
+     "Open-source Chrome website blocker that shows your to-do list instead (Notion, Todoist, TickTick, Google Tasks): "
+     "countdowns, allowances that re-block, six themes and a Lockdown mode.",
+     ["JavaScript", "Chrome Extensions", "Manifest V3"],
+     ("github", "github.com/tapariapurv/redirectory-chrome", "https://github.com/tapariapurv/redirectory-chrome")),
+    ("book-fill", "Logek", ["live", "cc"], "August 2026",
+     "Adaptive vocabulary app using Bayesian skill estimation and SM-2 spaced repetition, with MCQ "
+     "challenges, XP, streaks and unlockable themes.",
+     ["React", "TypeScript", "Firebase", "Tailwind"],
+     ("globe", "tapariapurv.github.io/Logek", "https://tapariapurv.github.io/Logek")),
+    ("laptop", "Hueframe", ["live", "cc"], "October 2026",
+     "Generates 4K&ndash;8K wallpapers for desktop, iPad and iPhone in any colour: 30 generative styles "
+     "with infinite variations, live device previews, colour matching and lossless PNG export up to 8K.",
+     ["JavaScript", "Canvas API", "HTML", "CSS"],
+     ("globe", "hueframe.vercel.app", "https://hueframe.vercel.app")),
+    ("pencil-fill", "Wordtick", ["live", "cc"], "October 2026",
+     "Words-to-time calculator for speeches, essays and scripts: reading-aloud and silent times "
+     "at three speeds. Also a Google Docs and Word add-in.",
+     ["JavaScript", "Apps Script", "Office Add-ins"],
+     ("globe", "wordtick.vercel.app", "https://wordtick.vercel.app")),
+    ("laptop", "Brim", ["live", "cc"], "November 2026",
+     "Free Mac menu bar app showing how close Claude, Codex, Cursor and nine more AI coding tools are "
+     "to their limits. Fork of OpenUsage with a Liquid Glass design, cost estimates and a Raycast extension.",
+     ["Swift", "SwiftUI", "Liquid Glass", "Raycast"],
+     ("globe", "tapariapurv.github.io/brim", "https://tapariapurv.github.io/brim/")),
 ]
 
 # ---------------------------------------------------------------- CSS
