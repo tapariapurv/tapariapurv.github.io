@@ -193,7 +193,7 @@ ACT = [
     ("speedometer2", "Sports &amp; Games", "Competitive roller skating (national 5th), table tennis and chess classes"),
 ]
 
-# badges: "live", "hw", "prog", "cc"
+# badges: "live", "hw", "swhw", "prog", "cc"
 PROJ = [
     ("geo-alt", "Bearing", ["live", "cc"], "November 2026",
      "Open-source focus and planning app for Mac, iPhone, iPad, Apple Watch and Windows: 12-week seasons, "
@@ -205,7 +205,7 @@ PROJ = [
      "money, dividends and splits, class and family games, and an agent API.",
      ["React", "TypeScript", "Firebase"],
      ("globe", "littlebulls.vercel.app", "https://littlebulls.vercel.app")),
-    ("shield-fill-check", "GuardianX", ["hw", "cc"], "November 2026",
+    ("shield-fill-check", "GuardianX", ["swhw", "cc"], "November 2026",
      "Quantum machine-learning theft detector for cash counters, built in the DRIPBL research program: Raspberry Pi "
      "fog node, quantum-kernel SVM ensemble, YOLOv8 cash detector and a live command-center dashboard.",
      ["Python", "Qiskit", "PyTorch", "Raspberry Pi"],
@@ -432,6 +432,7 @@ def achievements():
 BADGE = {
     "live": ("b-live", "circle-fill", AC, "Live"),
     "hw": ("b-hw", "cpu", CORAL, "Hardware"),
+    "swhw": ("b-hw", "cpu", CORAL, "Software + Hardware"),
     "prog": ("b-prog", "hammer", GOLD, "In Progress"),
     "cc": ("b-cc", "terminal-fill", CC, "Claude Code"),
 }

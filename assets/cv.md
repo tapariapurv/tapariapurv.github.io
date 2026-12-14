@@ -89,7 +89,7 @@ Robotics & Coding— MakerWorks Lab robotics (Micro:Bit to Arduino) and Mumbai C
 Academics— Olympiad preparation (SOF, IPM, NMTC), Cambridge Global Perspectives, Spanish and French at school, and Bhagavad Gita classes
 Sports & Games— Competitive roller skating (national 5th), table tennis and chess classes
 PROJECTS
-Bearing  Live Claude Code LittleBulls  Live Claude Code GuardianX  Hardware
+Bearing  Live Claude Code LittleBulls  Live Claude Code GuardianX  Software + Hardware
 | November 2026 |     |     | November 2026 |     | Claude Code |     |
 | ------------- | --- | --- | ------------- | --- | ----------- | --- |
 Open-source focus and planning app for Mac, Free paper trading for kids: real stocks, ETFs, November 2026

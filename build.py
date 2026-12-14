@@ -236,7 +236,7 @@ for i, p in enumerate(data["projects"]):
     if p["img"]:
         im = f'<img src="{p["img"]}" alt="{e(p["alt"])}" width="800" height="500" loading="lazy" decoding="async">'
     else:
-        im = f'<span class="noshot" aria-hidden="true"><b>{e(p["title"])}</b><span>{"no screenshot · hardware" if "t-hw" in cls else "no screenshot yet"}</span></span>'
+        im = f'<span class="noshot" aria-hidden="true"><b>{e(p["title"])}</b><span>{("no screenshot · software + hardware" if any("Software" in t for t in p["tags"]) else "no screenshot · hardware") if "t-hw" in cls else "no screenshot yet"}</span></span>'
     lbl = '' if p["img"] else f' aria-label="{e(p["title"])} (opens in a new tab)"'
     shot = f'<a class="pc-shot" href="{href}" target="_blank" rel="noopener" data-cursor="Open"{lbl}>{im}</a>' if href else f'<div class="pc-shot" data-cursor="Open">{im}</div>'
     links = "".join(f'<a href="{h}" class="lnk" target="_blank" rel="noopener">{e(l)}</a>' for h, l in p["links"])
