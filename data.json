@@ -87,6 +87,70 @@
    ]
   },
   {
+   "img": "assets/projects/homebase.webp",
+   "alt": "Screenshot of the HomeBase website: a shared household app shown on a phone with tasks, groceries, bills and meals",
+   "tags": [
+    "● Live",
+    "✳ Claude Code"
+   ],
+   "tagcls": [
+    "t-live",
+    "t-ai"
+   ],
+   "title": "HomeBase",
+   "desc": "One shared app for running a home: groceries with quantities, meals, tasks, reminders, bills, notes and a family calendar, synced live between everyone you live with. It shows who did what, works offline, and is built for iPhone, iPad, Mac, Apple Watch, Android and the web. — December 2026",
+   "tech": [
+    "SwiftUI",
+    "Jetpack Compose",
+    "React",
+    "Firebase"
+   ],
+   "links": [
+    [
+     "https://tapariapurv.github.io/HomeBase/",
+     "Open Website ↗"
+    ],
+    [
+     "https://homebase-nine-theta.vercel.app",
+     "Open Web App ↗"
+    ],
+    [
+     "https://github.com/tapariapurv/HomeBase",
+     "View on GitHub ↗"
+    ]
+   ]
+  },
+  {
+   "img": "assets/projects/foliwren.webp",
+   "alt": "Screenshot of the Foliwren website: the free PDF editor for Windows and Mac",
+   "tags": [
+    "● Live",
+    "✳ Claude Code"
+   ],
+   "tagcls": [
+    "t-live",
+    "t-ai"
+   ],
+   "title": "Foliwren",
+   "desc": "A free, open-source PDF editor for Windows and Mac: sign, comment, organize, redact, read scans with OCR, protect, compress and export PDFs, and ask AI about them on your own computer or with your own key. No account. — December 2026",
+   "tech": [
+    "Swift",
+    "SwiftUI",
+    "JavaScript",
+    "Ollama"
+   ],
+   "links": [
+    [
+     "https://tapariapurv.github.io/Foliwren/",
+     "Open Website ↗"
+    ],
+    [
+     "https://github.com/tapariapurv/Foliwren",
+     "View on GitHub ↗"
+    ]
+   ]
+  },
+  {
    "img": "assets/projects/indian-stock-data-hub.webp",
    "alt": "Screenshot of Indian Stock Data Hub analysing TCS: run totals, an AI verdict of Cautious, and key ratios like market cap, P/E and ROCE",
    "tags": [
@@ -400,6 +464,35 @@
      "View on GitHub ↗"
     ]
    ]
+  },
+  {
+   "img": "assets/projects/disbar.webp",
+   "alt": "Screenshot of the Disbar website: hide the macOS 27.3 Protection Override icon and choose which menu bar items stay",
+   "tags": [
+    "● Live",
+    "✳ Claude Code"
+   ],
+   "tagcls": [
+    "t-live",
+    "t-ai"
+   ],
+   "title": "Disbar",
+   "desc": "A tiny Mac utility that hides the macOS 27.3 Protection Override icon and Live Activity. A fork of Disbar by Josh Stuible, to which I added an allowlist and blocklist for choosing which menu bar items stay, visible AirDrop and system alerts, and a warning when a new app takes control. — December 2026",
+   "tech": [
+    "Swift",
+    "Objective-C",
+    "macOS"
+   ],
+   "links": [
+    [
+     "https://tapariapurv.github.io/disbar/",
+     "Open Website ↗"
+    ],
+    [
+     "https://github.com/tapariapurv/disbar",
+     "View on GitHub ↗"
+    ]
+   ]
   }
  ],
  "books": [
@@ -448,6 +541,51 @@
   {
    "date": "Dec 2026",
    "entries": [
+    {
+     "href": "https://tapariapurv.github.io/Foliwren/",
+     "title": "Foliwren",
+     "tags": [
+      [
+       "t-live",
+       "● Live"
+      ],
+      [
+       "t-ai",
+       "✳ Claude Code"
+      ]
+     ],
+     "desc": "Released a free, open-source PDF editor for Windows and Mac: sign, comment, redact, read scans and ask AI, with no account."
+    },
+    {
+     "href": "https://tapariapurv.github.io/disbar/",
+     "title": "Disbar",
+     "tags": [
+      [
+       "t-live",
+       "● Live"
+      ],
+      [
+       "t-ai",
+       "✳ Claude Code"
+      ]
+     ],
+     "desc": "Released a fork of Josh Stuible's Mac utility that hides the macOS 27.3 Protection Override icon, adding an allowlist and blocklist for menu bar items."
+    },
+    {
+     "href": "https://tapariapurv.github.io/HomeBase/",
+     "title": "HomeBase",
+     "tags": [
+      [
+       "t-live",
+       "● Live"
+      ],
+      [
+       "t-ai",
+       "✳ Claude Code"
+      ]
+     ],
+     "desc": "Launched one shared app for running a home: groceries, meals, tasks, bills and a family calendar, synced live for the whole household."
+    },
     {
      "href": "https://github.com/tapariapurv/dribpl_qml_pipeline_v2",
      "title": "GuardianX",

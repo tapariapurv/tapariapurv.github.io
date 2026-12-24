@@ -74,7 +74,7 @@ PROFILE = {
              ("pencil-fill", "Author &amp; Blogger"), ("geo-alt", "Mumbai, India")],
     "summary": (
         "Grade 5 student at Chatrabhuj Narsee School, Mumbai, and an AI builder who ships real software with "
-        "Claude Code. Has built 15 featured projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
+        "Claude Code. Has built 18 featured projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
         "(Bearing, Pomly, Brim), web apps in React, TypeScript, Next.js and Firebase "
         "(LittleBulls, Logek, Envoy), Chrome extensions, Python data tools, and Arduino and ESP8266 hardware. "
         "Primary researcher in the DRIPBL research program, where he built GuardianX, a quantum machine-learning "
@@ -99,7 +99,7 @@ STATS = [
     ("book-fill", "5", "Books Published"),
     ("lightning-fill", "96%", "Arduino Score"),
     ("trophy-fill", "&#8377;50K", "IEO Prize Won"),
-    ("code-slash", "15", "Featured Projects"),
+    ("code-slash", "18", "Featured Projects"),
 ]
 
 ACH = [
@@ -162,8 +162,8 @@ EXP = [
      "Designs, builds and ships free apps end to end: Mac, iPhone, iPad and Apple Watch apps, web apps, Chrome "
      "extensions and data tools, each with its own website, docs and releases."),
     ("github", "Open-Source Maintainer", "GitHub", "2026 &ndash; Present",
-     "Maintains Bearing, LittleBulls, GuardianX, Indian Stock Data Hub, Pomly, Envoy, Redirectory, Hueframe, "
-     "Wordtick and Brim as public repositories."),
+     "Maintains Bearing, LittleBulls, GuardianX, HomeBase, Foliwren, Indian Stock Data Hub, Pomly, Envoy, Redirectory, Hueframe, "
+     "Wordtick, Brim and Disbar as public repositories."),
     ("pencil-fill", "Author &amp; Self-Publisher", "Independent", "Mar 2025 &ndash; May 2026",
      "Researched, wrote and published <i>10-Year-Olds Decode the Stock Market</i> for young readers, "
      "then produced YouTube Shorts to market it."),
@@ -210,6 +210,14 @@ PROJ = [
      "fog node, quantum-kernel SVM ensemble, YOLOv8 cash detector and a live command-center dashboard.",
      ["Python", "Qiskit", "PyTorch", "Raspberry Pi"],
      ("github", "github.com/tapariapurv/dribpl_qml_pipeline_v2", "https://github.com/tapariapurv/dribpl_qml_pipeline_v2")),
+    ("person-fill", "HomeBase", ["live", "cc"], "December 2026",
+     "One shared app for running a home: groceries, meals, tasks, reminders, bills, notes and a family calendar, synced live between everyone you live with. Works offline on iPhone, iPad, Mac, Apple Watch, Android and the web.",
+     ["SwiftUI", "Jetpack Compose", "React", "Firebase"],
+     ("globe", "tapariapurv.github.io/HomeBase", "https://tapariapurv.github.io/HomeBase/")),
+    ("pencil-fill", "Foliwren", ["live", "cc"], "December 2026",
+     "Free, open-source PDF editor for Windows and Mac: sign, comment, organize, redact, read scans with OCR, protect, compress and export PDFs, and ask AI about them on your own computer or with your own key.",
+     ["Swift", "SwiftUI", "JavaScript", "Ollama"],
+     ("globe", "tapariapurv.github.io/Foliwren", "https://tapariapurv.github.io/Foliwren/")),
     ("calculator-fill", "Indian Stock Data Hub", ["live", "cc"], "September 2026",
      "Streamlit research desk for Indian listed companies: scrapes ratios and filings, extracts every "
      "figure from the PDFs, and exports Excel and Word reports. Optional AI runs fully offline via Ollama.",
@@ -269,6 +277,10 @@ PROJ = [
      "to their limits. Fork of OpenUsage with a Liquid Glass design, cost estimates and a Raycast extension.",
      ["Swift", "SwiftUI", "Liquid Glass", "Raycast"],
      ("globe", "tapariapurv.github.io/brim", "https://tapariapurv.github.io/brim/")),
+    ("shield-fill-check", "Disbar", ["live", "cc"], "December 2026",
+     "Tiny Mac utility that hides the macOS 27.3 Protection Override icon. Fork of Disbar by Josh Stuible with an added allowlist and blocklist for menu bar items, visible AirDrop and system alerts, and new-app warnings.",
+     ["Swift", "Objective-C", "macOS"],
+     ("globe", "tapariapurv.github.io/disbar", "https://tapariapurv.github.io/disbar/")),
 ]
 
 # ---------------------------------------------------------------- CSS

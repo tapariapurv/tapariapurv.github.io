@@ -6,11 +6,11 @@ tapariapurv.github.io
 Student· Coder· Author & Blogger· Mumbai, India
 youtube.com/@decodewithpurv
 tapariapurv.beehiiv.com
-#1 5 96% ₹50K 15
+#1 5 96% ₹50K 18
 INTERNATIONAL RANK BOOKS PUBLISHED ARDUINO SCORE IEO PRIZE WON FEATURED PROJECTS
 PROFILE PUBLISHED BOOKS
 Grade 5 student at Chatrabhuj Narsee School, Mumbai, and an AI builder who ships 10-Year-Olds Decode the Stock Market Amazon
-real software with Claude Code. Has built 15 featured projects: native apps for Mac,
+real software with Claude Code. Has built 18 featured projects: native apps for Mac,
 Dubai and a Futuristic City Bribooks
 iPhone, iPad and Apple Watch in Swift and SwiftUI (Bearing, Pomly, Brim), web apps
 in React, TypeScript, Next.js and Firebase (LittleBulls, Logek, Envoy), Chrome The Tour to DigiDream Bribooks
@@ -39,9 +39,9 @@ releases.
 Claude Code in Action
 Open-Source Maintainer Anthropic Academy
 GitHub · 2026 – Present Perfect 8/8 quiz score · View → · Verify →
-Maintains Bearing, LittleBulls, GuardianX, Indian Stock Data Hub, Pomly, Envoy,
+Maintains Bearing, LittleBulls, GuardianX, HomeBase, Foliwren, Indian Stock Data Hub,
 EDUCATION
-Redirectory, Hueframe, Wordtick and Brim as public repositories.
+Pomly, Envoy, Redirectory, Hueframe, Wordtick, Brim and Disbar as public repositories.
 Chatrabhuj Narsee School
 Author & Self-Publisher
 Student · Grade 5 · 2019 – Present
@@ -60,8 +60,8 @@ Python · Computer Programming · May – Aug 2026
 Variables, conditionals, loops, functions and data structures.
 
 SKILLS
-| CODE | HTML & CSS · JavaScript · TypeScript · Python · C++ · Swift · Block Coding |     |     |     |     |     |
-| ---- | -------------------------------------------------------------------------- | --- | --- | --- | --- | --- |
+| CODE | HTML & CSS · JavaScript · TypeScript · Python · C++ · Swift · Block Coding |     |     |     |     |
+| ---- | -------------------------------------------------------------------------- | --- | --- | --- | --- |
 WEB React · Next.js · Preact · Tailwind CSS · GSAP · Vite · PWAs · Chrome Extensions (MV3)
 APPLE SwiftUI · AppKit · WidgetKit · Live Activities · watchOS · File Provider · Menu bar apps
 BACKEND Firebase · SQLite · FastAPI · Express · Streamlit · REST APIs · Vercel · GitHub Pages
@@ -70,10 +70,10 @@ AI
 Nano Banana Pro
 HARDWARE Arduino · ESP8266 / ESP32 · Raspberry Pi · NeoPixels · Sensors & servos · PID control · 3D-printed enclosures
 DATA Web scraping · PDF data extraction · Stock market analysis · Excel (formulas, macros) · PowerPoint
-| TOOLS    | Git & GitHub · GitHub Actions · Xcode · Obsidian · Affinity            |     |     |     |     |     |
-| -------- | ---------------------------------------------------------------------- | --- | --- | --- | --- | --- |
-| WRITING  | Stories · Essays · Speeches · Newsletter (Beehiiv) · 5 published books |     |     |     |     |     |
-| SPEAKING | Debate · Model UN · Public speaking · Presentations                    |     |     |     |     |     |
+| TOOLS    | Git & GitHub · GitHub Actions · Xcode · Obsidian · Affinity            |     |     |     |     |
+| -------- | ---------------------------------------------------------------------- | --- | --- | --- | --- |
+| WRITING  | Stories · Essays · Speeches · Newsletter (Beehiiv) · 5 published books |     |     |     |     |
+| SPEAKING | Debate · Model UN · Public speaking · Presentations                    |     |     |     |     |
 ACHIEVEMENTS
 International English Olympiad (IEO · SOF)— Int'l Rank 1: Grade 1 & Grade 3 Level 1 (40/40) · School Rank 1: Grade 2 (39/40) · Won ₹50,000: Grade 3
 Level 2 (40/40, Int'l Rank 1)
@@ -90,82 +90,97 @@ Academics— Olympiad preparation (SOF, IPM, NMTC), Cambridge Global Perspective
 Sports & Games— Competitive roller skating (national 5th), table tennis and chess classes
 PROJECTS
 Bearing  Live Claude Code LittleBulls  Live Claude Code GuardianX  Software + Hardware
-| November 2026 |     |     | November 2026 |     | Claude Code |     |
-| ------------- | --- | --- | ------------- | --- | ----------- | --- |
+| November 2026 |     | November 2026 |     | Claude Code |     |
+| ------------- | --- | ------------- | --- | ----------- | --- |
 Open-source focus and planning app for Mac, Free paper trading for kids: real stocks, ETFs, November 2026
 iPhone, iPad, Apple Watch and Windows: 12- bonds and crypto on 41 exchanges at live prices
 Quantum machine-learning theft detector for cash
 week seasons, time-blocking with calendar sync, with pretend money, dividends and splits, class
 counters, built in the DRIPBL research program:
-| focus timers with app blocking and a local AI |     |     | and family games, and an agent API. |     |     |     |
-| --------------------------------------------- | --- | --- | ----------------------------------- | --- | --- | --- |
+| focus timers with app blocking and a local AI |     | and family games, and an agent API. |     |     |     |
+| --------------------------------------------- | --- | ----------------------------------- | --- | --- | --- |
 Raspberry Pi fog node, quantum-kernel SVM
 coach.
-|               |            |     | React TypeScript | Firebase | ensemble, YOLOv8 cash detector and a live |     |
-| ------------- | ---------- | --- | ---------------- | -------- | ----------------------------------------- | --- |
-| Swift SwiftUI | MCP Ollama |     |                  |          | command-center dashboard.                 |     |
+|               |            | React TypeScript | Firebase | ensemble, YOLOv8 cash detector and a live |     |
+| ------------- | ---------- | ---------------- | -------- | ----------------------------------------- | --- |
+| Swift SwiftUI | MCP Ollama |                  |          | command-center dashboard.                 |     |
 littlebulls.vercel.app
-|     |     |     |     |     | Python | Qiskit PyTorch Raspberry Pi |
-| --- | --- | --- | --- | --- | ------ | --------------------------- |
+|     |     |     |     | Python Qiskit PyTorch | Raspberry Pi |
+| --- | --- | --- | --- | --------------------- | ------------ |
 bearing-planner.vercel.app
 github.com/tapariapurv/
 dribpl_qml_pipeline_v2
-| Indian Stock Data Hub  |     |      | Pomly                                       |                  | Envoy                                          |                  |
-| ---------------------- | --- | ---- | ------------------------------------------- | ---------------- | ---------------------------------------------- | ---------------- |
-|                        |     | Live |                                             | Live Claude Code |                                                | Live Claude Code |
-| Claude Code            |     |      | October 2026                                |                  | September 2026                                 |                  |
-|                        |     |      | Free, open-source native Pomodoro timer for |                  | Private, local-first AI workspace for Model UN |                  |
+| HomeBase      |                  | Foliwren      |                  | Indian Stock Data Hub  |      |
+| ------------- | ---------------- | ------------- | ---------------- | ---------------------- | ---- |
+|               | Live Claude Code |               | Live Claude Code |                        | Live |
+| December 2026 |                  | December 2026 |                  | Claude Code            |      |
+One shared app for running a home: groceries, Free, open-source PDF editor for Windows and
 September 2026
-iPhone, iPad, Mac and Apple Watch: Live delegates: chats with research documents with
+meals, tasks, reminders, bills, notes and a family Mac: sign, comment, organize, redact, read scans
 Streamlit research desk for Indian listed
-Activities, widgets, a Mac menu bar timer, Watch citations, drafts position papers for Word or PDF,
+calendar, synced live between everyone you live with OCR, protect, compress and export PDFs,
 companies: scrapes ratios and filings, extracts
-|     |     |     | complications, pairing-code sync and a site- |     | simulates an opposing delegation, and runs |     |
-| --- | --- | --- | -------------------------------------------- | --- | ------------------------------------------ | --- |
+with. Works offline on iPhone, iPad, Mac, Apple and ask AI about them on your own computer or
 every figure from the PDFs, and exports Excel and
-|     |     |     | blocking browser extension. |     | committee timers. Fully offline via Ollama. |     |
-| --- | --- | --- | --------------------------- | --- | ------------------------------------------- | --- |
+| Watch, Android and the web. |     | with your own key. |     |     |     |
+| --------------------------- | --- | ------------------ | --- | --- | --- |
 Word reports. Optional AI runs fully offline via
-Ollama. Swift SwiftUI WidgetKit Firebase Next.js FastAPI ChromaDB Ollama
-Python Streamlit Ollama tapariapurv.github.io/pomly github.com/tapariapurv/envoy
-github.com/tapariapurv/indian-stock-data-
+SwiftUI Jetpack Compose React Swift SwiftUI JavaScript Ollama Ollama.
+Firebase tapariapurv.github.io/Foliwren Python Streamlit Ollama
+tapariapurv.github.io/HomeBase github.com/tapariapurv/indian-stock-data-
 hub
 
-Radar System  Hardware Air Quality Monitor  Hardware Market Alert Matrix  Hardware
-| May 2026 |     | November 2025 |     | August 2026 |     |
-| -------- | --- | ------------- | --- | ----------- | --- |
-Arduino UNO radar using an ultrasonic sensor for Portable AQI monitor built during Delhi's air crisis: ESP8266 device with a 16-LED NeoPixel ring
-signal processing and real-time object detection. MQ135 gas sensor, 128×64 OLED and Arduino showing live market movement — one LED per
-|             |            | Nano in a custom enclosure. |         | 0.2% move, piezo alarm past 1%. |                |
-| ----------- | ---------- | --------------------------- | ------- | ------------------------------- | -------------- |
-| Arduino C++ | Ultrasonic |                             |         |                                 |                |
-|             |            | Arduino C++                 | Sensors | ESP8266 C++                     | NeoPixels APIs |
-Watch on YouTube
-Watch on YouTube
-Neo-Pixel Game  Hardware Redirectory  Live Claude Code Logek  Live Claude Code
-| January 2026 |     | October 2026 |     | August 2026 |     |
-| ------------ | --- | ------------ | --- | ----------- | --- |
-Playable 8×8 NeoPixel grid game with piezo Open-source Chrome website blocker that shows Adaptive vocabulary app using Bayesian skill
-buzzer, rechargeable battery and 3D-printed your to-do list instead (Notion, Todoist, TickTick, estimation and SM-2 spaced repetition, with MCQ
-enclosure. Google Tasks): countdowns, allowances that re- challenges, XP, streaks and unlockable themes.
-block, six themes and a Lockdown mode.
-| Arduino C++ | NeoPixels |            |                   | React TypeScript | Firebase Tailwind |
-| ----------- | --------- | ---------- | ----------------- | ---------------- | ----------------- |
-|             |           | JavaScript | Chrome Extensions |                  |                   |
-github.com/tapariapurv/neopixel-game tapariapurv.github.io/Logek
+Pomly  Live Claude Code Envoy  Live Claude Code Radar System  Hardware
+| October 2026 |     | September 2026 |     | May 2026 |     |
+| ------------ | --- | -------------- | --- | -------- | --- |
+Free, open-source native Pomodoro timer for Private, local-first AI workspace for Model UN Arduino UNO radar using an ultrasonic sensor for
+iPhone, iPad, Mac and Apple Watch: Live delegates: chats with research documents with signal processing and real-time object detection.
+Activities, widgets, a Mac menu bar timer, Watch citations, drafts position papers for Word or PDF,
+|                                              |     |                                            |     | Arduino C++ | Ultrasonic |
+| -------------------------------------------- | --- | ------------------------------------------ | --- | ----------- | ---------- |
+| complications, pairing-code sync and a site- |     | simulates an opposing delegation, and runs |     |             |            |
+blocking browser extension. committee timers. Fully offline via Ollama. Watch on YouTube
+| Swift SwiftUI               | WidgetKit Firebase | Next.js FastAPI              | ChromaDB Ollama |     |     |
+| --------------------------- | ------------------ | ---------------------------- | --------------- | --- | --- |
+| tapariapurv.github.io/pomly |                    | github.com/tapariapurv/envoy |                 |     |     |
+Air Quality Monitor  Hardware Market Alert Matrix  Hardware Neo-Pixel Game  Hardware
+| November 2025 |     | August 2026 |     | January 2026 |     |
+| ------------- | --- | ----------- | --- | ------------ | --- |
+Portable AQI monitor built during Delhi's air crisis: ESP8266 device with a 16-LED NeoPixel ring Playable 8×8 NeoPixel grid game with piezo
+MQ135 gas sensor, 128×64 OLED and Arduino showing live market movement — one LED per buzzer, rechargeable battery and 3D-printed
+Nano in a custom enclosure. 0.2% move, piezo alarm past 1%. enclosure.
+Arduino C++ Sensors ESP8266 C++ NeoPixels APIs Arduino C++ NeoPixels
+| Watch on YouTube |     |     |     | github.com/tapariapurv/neopixel-game |     |
+| ---------------- | --- | --- | --- | ------------------------------------ | --- |
+Redirectory  Live Claude Code Logek  Live Claude Code Hueframe  Live Claude Code
+| October 2026 |     | August 2026 |     | October 2026 |     |
+| ------------ | --- | ----------- | --- | ------------ | --- |
+Open-source Chrome website blocker that shows Adaptive vocabulary app using Bayesian skill Generates 4K–8K wallpapers for desktop, iPad
+your to-do list instead (Notion, Todoist, TickTick, estimation and SM-2 spaced repetition, with MCQ and iPhone in any colour: 30 generative styles
+Google Tasks): countdowns, allowances that re- challenges, XP, streaks and unlockable themes. with infinite variations, live device previews,
+block, six themes and a Lockdown mode. colour matching and lossless PNG export up to
+|     |     | React TypeScript | Firebase Tailwind |     |     |
+| --- | --- | ---------------- | ----------------- | --- | --- |
+8K.
+| JavaScript Chrome Extensions |     |     |     |     |     |
+| ---------------------------- | --- | --- | --- | --- | --- |
+tapariapurv.github.io/Logek
+|     |     |     |     | JavaScript Canvas API | HTML CSS |
+| --- | --- | --- | --- | --------------------- | -------- |
 Manifest V3
+hueframe.vercel.app
 github.com/tapariapurv/redirectory-chrome
-Hueframe  Live Claude Code Wordtick  Live Claude Code Brim  Live Claude Code
-| October 2026 |     | October 2026 |     | November 2026 |     |
-| ------------ | --- | ------------ | --- | ------------- | --- |
-Generates 4K–8K wallpapers for desktop, iPad Words-to-time calculator for speeches, essays and Free Mac menu bar app showing how close
-and iPhone in any colour: 30 generative styles scripts: reading-aloud and silent times at three Claude, Codex, Cursor and nine more AI coding
-with infinite variations, live device previews, speeds. Also a Google Docs and Word add-in. tools are to their limits. Fork of OpenUsage with a
-colour matching and lossless PNG export up to Liquid Glass design, cost estimates and a Raycast
-|     |     | JavaScript | Apps Script Office Add-ins |            |     |
-| --- | --- | ---------- | -------------------------- | ---------- | --- |
-| 8K. |     |            |                            | extension. |     |
+Wordtick  Live Claude Code Brim  Live Claude Code Disbar  Live Claude Code
+| October 2026 |     | November 2026 |     | December 2026 |     |
+| ------------ | --- | ------------- | --- | ------------- | --- |
+Words-to-time calculator for speeches, essays and Free Mac menu bar app showing how close Tiny Mac utility that hides the macOS 27.3
+scripts: reading-aloud and silent times at three Claude, Codex, Cursor and nine more AI coding Protection Override icon. Fork of Disbar by Josh
+speeds. Also a Google Docs and Word add-in. tools are to their limits. Fork of OpenUsage with a Stuible with an added allowlist and blocklist for
+Liquid Glass design, cost estimates and a Raycast menu bar items, visible AirDrop and system alerts,
+| JavaScript Apps Script | Office Add-ins |            |     |                       |     |
+| ---------------------- | -------------- | ---------- | --- | --------------------- | --- |
+|                        |                | extension. |     | and new-app warnings. |     |
 wordtick.vercel.app
-JavaScript Canvas API HTML CSS Swift SwiftUI Liquid Glass Raycast
-| hueframe.vercel.app |     |     |     | tapariapurv.github.io/brim |     |
-| ------------------- | --- | --- | --- | -------------------------- | --- |
+|     |     | Swift SwiftUI              | Liquid Glass Raycast | Swift Objective-C            | macOS |
+| --- | --- | -------------------------- | -------------------- | ---------------------------- | ----- |
+|     |     | tapariapurv.github.io/brim |                      | tapariapurv.github.io/disbar |       |
