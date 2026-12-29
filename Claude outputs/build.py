@@ -74,7 +74,7 @@ PROFILE = {
              ("pencil-fill", "Author &amp; Blogger"), ("geo-alt", "Mumbai, India")],
     "summary": (
         "Grade 5 student at Chatrabhuj Narsee School, Mumbai, and an AI builder who ships real software with "
-        "Claude Code. Has built 18 featured projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
+        "Claude Code. Has built 19 featured projects: native apps for Mac, iPhone, iPad and Apple Watch in Swift and SwiftUI "
         "(Bearing, Pomly, Brim), web apps in React, TypeScript, Next.js and Firebase "
         "(LittleBulls, Logek, Envoy), Chrome extensions, Python data tools, and Arduino and ESP8266 hardware. "
         "Primary researcher in the DRIPBL research program, where he built GuardianX, a quantum machine-learning "
@@ -99,7 +99,7 @@ STATS = [
     ("book-fill", "5", "Books Published"),
     ("lightning-fill", "96%", "Arduino Score"),
     ("trophy-fill", "&#8377;50K", "IEO Prize Won"),
-    ("code-slash", "18", "Featured Projects"),
+    ("code-slash", "19", "Featured Projects"),
 ]
 
 ACH = [
@@ -196,8 +196,8 @@ ACT = [
 # badges: "live", "hw", "swhw", "prog", "cc"
 PROJ = [
     ("geo-alt", "Bearing", ["live", "cc"], "November 2026",
-     "Open-source focus and planning app for Mac, iPhone, iPad, Apple Watch and Windows: 12-week seasons, "
-     "time-blocking with calendar sync, focus timers with app blocking and a local AI coach.",
+     "Open-source focus and planning app for Mac, iPhone, iPad, Apple Watch, Android, Windows and Linux: 12-week seasons, "
+     "boards, habits, time-blocking with calendar sync, focus timers with app blocking and an AI coach.",
      ["Swift", "SwiftUI", "MCP", "Ollama"],
      ("globe", "bearing-planner.vercel.app", "https://bearing-planner.vercel.app")),
     ("bar-chart-fill", "LittleBulls", ["live", "cc"], "November 2026",
@@ -218,6 +218,10 @@ PROJ = [
      "Free, open-source PDF editor for Windows and Mac: sign, comment, organize, redact, read scans with OCR, protect, compress and export PDFs, and ask AI about them on your own computer or with your own key.",
      ["Swift", "SwiftUI", "JavaScript", "Ollama"],
      ("globe", "tapariapurv.github.io/Foliwren", "https://tapariapurv.github.io/Foliwren/")),
+    ("person-fill", "Apni Bachat", ["prog", "cc"], "December 2026",
+     "Wage and savings tracker for people who work in several homes, built for Technovation 2026: pay, leave, advances, voice entry and WhatsApp pay slips in Hindi and English. Research preview with an open waitlist.",
+     ["React Native", "Expo", "TypeScript", "Firebase"],
+     ("globe", "apni-bachat-app.web.app", "https://apni-bachat-app.web.app")),
     ("calculator-fill", "Indian Stock Data Hub", ["live", "cc"], "September 2026",
      "Streamlit research desk for Indian listed companies: scrapes ratios and filings, extracts every "
      "figure from the PDFs, and exports Excel and Word reports. Optional AI runs fully offline via Ollama.",
@@ -460,7 +464,10 @@ def projects():
               if link else "")
         cards.append(f'<div class="card"><div class="t">{ic(icon, AC, 9.5)}{name} {bs}</div>'
                      f'<div class="dt">{date}</div><div class="x">{desc}</div><div>{tg}</div>{lk}</div>')
-    return (f'<div class="p2">{h2("dot", "Projects")}<div class="proj-grid">' + "".join(cards) + "</div></div>")
+    # a lone last card goes full width below the grid (spanning columns breaks WeasyPrint's paging)
+    n = len(cards) - (len(cards) % 3 == 1)
+    return (f'<div class="p2">{h2("dot", "Projects")}<div class="proj-grid">' + "".join(cards[:n]) + "</div>"
+            + "".join(f'<div style="margin-top: 4pt">{c}</div>' for c in cards[n:]) + "</div>")
 
 
 def build():
